@@ -1,0 +1,231 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  color: #fff;
+  background: linear-gradient(160deg, #163b22, #081c12);
+  padding: 18px;
+}
+
+.app {
+  max-width: 650px;
+  margin: auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.eyebrow {
+  color: #9ee6a2;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+h1 {
+  font-size: 27px;
+  margin: 5px 0;
+}
+
+h1 span {
+  color: #9ee6a2;
+}
+
+.best, .stat {
+  background: #214d2d;
+  padding: 12px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.best strong {
+  display: block;
+  font-size: 22px;
+  color: #ffdc62;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.stat {
+  font-size: 12px;
+  color: #b9e6bd;
+}
+
+.stat strong {
+  display: block;
+  color: white;
+  font-size: 22px;
+  margin-top: 7px;
+}
+
+.game-wrap {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border: 4px solid #a4d47c;
+  border-radius: 15px;
+  background: #79b94e;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  touch-action: none;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #102b18c9;
+  padding: 20px;
+}
+
+.overlay.hidden {
+  display: none;
+}
+
+.overlay-card {
+  text-align: center;
+  max-width: 300px;
+}
+
+.big-icon {
+  font-size: 55px;
+}
+
+.overlay h2 {
+  font-size: 24px;
+}
+
+.overlay p {
+  color: #d3e9d4;
+  line-height: 1.5;
+}
+
+button {
+  border: 0;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#startBtn {
+  background: #ffda55;
+  color: #243d20;
+  padding: 15px 25px;
+  border-radius: 30px;
+  font-size: 16px;
+  margin-top: 12px;
+}
+
+.fruit-guide {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 5px;
+  margin: 14px 0;
+}
+
+.fruit-guide div {
+  background: #214d2d;
+  border-radius: 10px;
+  text-align: center;
+  padding: 9px 2px;
+  font-size: 13px;
+}
+
+.fruit-guide b {
+  display: block;
+  color: #ffdc62;
+  margin-top: 4px;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  background: #214d2d;
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.control-copy {
+  font-size: 13px;
+}
+
+.control-copy p {
+  color: #c1dfc4;
+  line-height: 1.4;
+}
+
+.pad {
+  display: grid;
+  grid-template-columns: repeat(3, 42px);
+  grid-template-rows: repeat(2, 42px);
+  gap: 5px;
+}
+
+.dir {
+  background: #a4d47c;
+  color: #183a1d;
+  border-radius: 9px;
+  font-size: 18px;
+}
+
+.up {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.left {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.down {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.right {
+  grid-column: 3;
+  grid-row: 2;
+}
+
+footer {
+  text-align: center;
+  color: #b8d9bb;
+  font-size: 12px;
+  margin-top: 22px;
+}
+
+@media (max-width: 380px) {
+  body {
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .controls {
+    padding: 9px;
+  }
+}
