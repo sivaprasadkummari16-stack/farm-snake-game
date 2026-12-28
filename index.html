@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#287a35">
+<title>Farm Snake Adventure</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header>
+    <div>
+      <p class="eyebrow">🌿 WELCOME TO THE FARM</p>
+      <h1>Farm Snake <span>Adventure</span></h1>
+    </div>
+    <div class="best">BEST <strong id="best">0</strong></div>
+  </header>
+
+  <section class="stats">
+    <div class="stat">🏆 SCORE<strong id="score">0</strong></div>
+    <div class="stat">🐍 LENGTH<strong id="length">3</strong></div>
+    <div class="stat">⚡ LEVEL<strong id="level">1</strong></div>
+  </section>
+
+  <main class="game-wrap">
+    <canvas id="game"></canvas>
+    <div class="overlay" id="overlay">
+      <div class="overlay-card">
+        <div class="big-icon" id="overlayIcon">🐍</div>
+        <h2 id="overlayTitle">Ready for an adventure?</h2>
+        <p id="overlayText">Eat fruits, grow longer and avoid biting your tail!</p>
+        <button id="startBtn">▶ START GAME</button>
+      </div>
+    </div>
+  </main>
+
+  <div class="fruit-guide">
+    <div>🍎 <b>10</b></div>
+    <div>🍌 <b>20</b></div>
+    <div>🍊 <b>30</b></div>
+    <div>🍓 <b>40</b></div>
+    <div>🍇 <b>50</b></div>
+    <div>🍉 <b>100</b></div>
+  </div>
+
+  <section class="controls">
+    <div>
+      <strong>HOW TO PLAY</strong>
+      <p>Swipe on the farm or use the arrows</p>
+    </div>
+    <div class="pad">
+      <button class="dir up" data-dir="up">▲</button>
+      <button class="dir left" data-dir="left">◀</button>
+      <button class="dir down" data-dir="down">▼</button>
+      <button class="dir right" data-dir="right">▶</button>
+    </div>
+  </section>
+
+  <footer>🌻 Take care of your snake and enjoy the harvest! 🌻</footer>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
